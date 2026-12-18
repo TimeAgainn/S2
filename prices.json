@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:46:43+00:00",
+  "generated_at": "2026-12-18T17:07:00+00:00",
   "items": [
     {
       "id": "breakout",
@@ -8,15 +8,11 @@
       "category": "Caisses",
       "status": "Gel des drops : déc. 2025",
       "blurb": "Contient le Couteau Papillon. Caisse d'opération discontinuée depuis 2016 ; offre définitivement figée depuis le gel Valve de décembre 2025.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 5.35,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 7.85,
+      "steam_volume": "2,247",
+      "skinport_price": 5.08,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 8.74
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 5.8
@@ -372,6 +368,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 5.35
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 7.85
         }
       ]
     },
@@ -382,15 +382,11 @@
       "category": "Caisses",
       "status": "Gel des drops : déc. 2025",
       "blurb": "Contient les 5 couteaux originaux (Karambit, M9 Bayonet, Bayonet, Flip, Gut) en finitions Fade / Crimson Web / Case Hardened, plus AWP Asiimov et AK-47 Redline.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 2.31,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 3.35,
+      "steam_volume": "1,826",
+      "skinport_price": 2.37,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 4.03
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 2.65
@@ -746,6 +742,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 2.31
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 3.35
         }
       ]
     },
@@ -756,15 +756,11 @@
       "category": "Caisses",
       "status": "Sortie du pool actif : mars 2026",
       "blurb": "Partage le pool de gants d'Operation Broken Fang pour une fraction du prix. Vient tout juste de sortir du pool actif — rareté toute récente.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 0.26,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 0.24,
+      "steam_volume": "14,457",
+      "skinport_price": 0.18,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 0.27
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 0.24
@@ -1120,6 +1116,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 0.26
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 0.24
         }
       ]
     },
@@ -1130,15 +1130,11 @@
       "category": "Caisses",
       "status": "Référence",
       "blurb": "La toute première caisse de gants. Sert de point de comparaison : plus chère que les autres, pas une caisse d'opération.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 6.9,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 8.48,
+      "steam_volume": "1,455",
+      "skinport_price": 7,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 10.92
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 7.14
@@ -1494,6 +1490,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 6.9
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 8.48
         }
       ]
     },
@@ -1504,15 +1504,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Caisse d'opération historique, l'une des plus rares du jeu.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 56.97,
+      "steam_volume": "38",
       "skinport_price": 40.46,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 68.95
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 46.95
@@ -1868,6 +1864,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 40.46
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 56.97
         }
       ]
     },
@@ -1878,15 +1878,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Caisse d'opération contenant le Bowie Knife et le Butterfly Knife.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 4.31,
+      "steam_volume": "450",
       "skinport_price": 2.95,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 5.09
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 3.34
@@ -2242,6 +2238,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 2.95
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 4.31
         }
       ]
     },
@@ -2252,15 +2252,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Première caisse de la série Chroma, gants non inclus (avant leur introduction).",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 2.99,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 4.4,
+      "steam_volume": "680",
+      "skinport_price": 3.09,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 5.22
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 3.55
@@ -2616,6 +2612,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 2.99
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 4.4
         }
       ]
     },
@@ -2626,15 +2626,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Suite de la série Chroma, skins à finition colorée type Doppler/Gamma.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 3.19,
+      "steam_volume": "1,942",
       "skinport_price": 2.35,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 4.31
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 2.69
@@ -2990,6 +2986,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 2.35
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 3.19
         }
       ]
     },
@@ -3000,15 +3000,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Dernière caisse Chroma avant l'arrivée des gants sur le marché.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 3.1,
+      "steam_volume": "2,613",
       "skinport_price": 2.15,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 3.76
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 2.44
@@ -3364,6 +3360,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 2.15
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 3.1
         }
       ]
     },
@@ -3374,15 +3374,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Introduit le Falchion Knife.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 1.24,
+      "steam_volume": "1,479",
       "skinport_price": 0.9,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 1.7
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 1.14
@@ -3738,6 +3734,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 0.9
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 1.24
         }
       ]
     },
@@ -3748,15 +3748,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Introduit les Shadow Daggers.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 1.06,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 1.4,
+      "steam_volume": "1,531",
+      "skinport_price": 1.05,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 1.57
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 1.12
@@ -4112,6 +4108,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 1.06
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 1.4
         }
       ]
     },
@@ -4122,15 +4122,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Introduit le Bowie Knife et le R8 Revolver.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 2.44,
+      "steam_volume": "2,008",
       "skinport_price": 1.72,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 2.89
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 1.93
@@ -4486,6 +4482,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 1.72
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 2.44
         }
       ]
     },
@@ -4496,15 +4496,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Introduit le Gamma Doppler et les couteaux finition Ultraviolet.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 1.98,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 2.68,
+      "steam_volume": "2,187",
+      "skinport_price": 1.95,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 3.19
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 2.12
@@ -4860,6 +4856,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 1.98
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 2.68
         }
       ]
     },
@@ -4870,15 +4870,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Suite de la série Gamma.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 2.95,
+      "steam_volume": "2,460",
       "skinport_price": 1.95,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 3.3
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 2.07
@@ -5234,6 +5230,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 1.95
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 2.95
         }
       ]
     },
@@ -5244,15 +5244,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Première caisse sans vote communautaire, sélection Valve.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 3.39,
+      "steam_volume": "1,901",
       "skinport_price": 2.27,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 2.54
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 2.53
@@ -5608,6 +5604,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 2.27
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 3.39
         }
       ]
     },
@@ -5618,15 +5618,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Suite de la série Spectrum.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 2.64,
+      "steam_volume": "5,702",
       "skinport_price": 1.87,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 3.17
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 2.14
@@ -5982,6 +5978,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 1.87
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 2.64
         }
       ]
     },
@@ -5992,15 +5992,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Introduit le Talon Knife et les Bloodhound Gloves.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 29.1,
+      "steam_volume": "43",
       "skinport_price": 19.4,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 31.22
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 20.72
@@ -6356,6 +6352,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 19.4
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 29.1
         }
       ]
     },
@@ -6366,15 +6366,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Introduit le Ursus Knife, votée par la communauté.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 0.35,
+      "steam_volume": "4,199",
       "skinport_price": 0.32,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 0.5
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 0.3
@@ -6730,6 +6726,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 0.32
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 0.35
         }
       ]
     },
@@ -6740,15 +6740,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Introduit le Navaja Knife et les Hand Wraps.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 0.92,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 1.39,
+      "steam_volume": "3,747",
+      "skinport_price": 0.9,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 1.67
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 1.02
@@ -7104,6 +7100,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 0.92
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 1.39
         }
       ]
     },
@@ -7114,15 +7114,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Introduit le Nomad Knife, en lien avec le mode Danger Zone.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 0.64,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 0.98,
+      "steam_volume": "10,261",
+      "skinport_price": 0.63,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 1.17
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 0.72
@@ -7478,6 +7474,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 0.64
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 0.98
         }
       ]
     },
@@ -7488,15 +7488,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Caisse d'entrée de gamme sans nouveau couteau.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 0.69,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 1.01,
+      "steam_volume": "7,031",
+      "skinport_price": 0.67,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 1.18
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 0.74
@@ -7852,6 +7848,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 0.69
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 1.01
         }
       ]
     },
@@ -7863,14 +7863,10 @@
       "status": "Hors pool de drop",
       "blurb": "Suite de la série Prisma.",
       "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 0.68,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_volume": "7,469",
+      "skinport_price": 0.67,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 1.18
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 0.73
@@ -8226,6 +8222,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 0.68
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 0.67
         }
       ]
     },
@@ -8236,15 +8236,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Caisse anniversaire des 20 ans de la licence Counter-Strike.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 0.73,
+      "steam_volume": "3,138",
       "skinport_price": 0.5,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 0.86
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 0.6
@@ -8600,6 +8596,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 0.5
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 0.73
         }
       ]
     },
@@ -8610,15 +8610,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Introduit le Paracord Knife et le Survival Knife.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 4.08,
+      "steam_volume": "391",
       "skinport_price": 2.72,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 4.66
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 2.97
@@ -8974,6 +8970,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 2.72
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 4.08
         }
       ]
     },
@@ -8984,15 +8984,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Introduit le Kukri Knife.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 0.31,
+      "steam_volume": "13,941",
       "skinport_price": 0.25,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 0.42
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 0.28
@@ -9348,6 +9344,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 0.25
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 0.31
         }
       ]
     },
@@ -9358,15 +9358,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Introduit le Skeleton Knife et les Hydra Gloves.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 5.45,
+      "steam_volume": "1,063",
       "skinport_price": 3.72,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 5.53
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 4.02
@@ -9722,6 +9718,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 3.72
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 5.45
         }
       ]
     },
@@ -9732,15 +9732,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Thématique infiltration, sans nouveau couteau.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 0.28,
+      "steam_volume": "5,930",
       "skinport_price": 0.33,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 0.36
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 0.28
@@ -10096,6 +10092,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 0.33
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 0.28
         }
       ]
     },
@@ -10106,15 +10106,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Dernière caisse liée à une Operation payante.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 8.14,
+      "steam_volume": "271",
       "skinport_price": 5.03,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 7.36
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 5
@@ -10470,6 +10466,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 5.03
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 8.14
         }
       ]
     },
@@ -10480,15 +10480,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Caisse à thème onirique, sans nouveau couteau.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 0.54,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 0.73,
+      "steam_volume": "98,719",
+      "skinport_price": 0.51,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 1.04
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 0.74
@@ -10844,6 +10840,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 0.54
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 0.73
         }
       ]
     },
@@ -10854,15 +10854,11 @@
       "category": "Caisses",
       "status": "En pool actif",
       "blurb": "L'une des caisses les plus récentes encore en circulation active.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 0.2,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 0.15,
+      "steam_volume": "67,531",
+      "skinport_price": 0.13,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 0.18
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 0.2
@@ -11218,6 +11214,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 0.2
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 0.15
         }
       ]
     },
@@ -11228,15 +11228,11 @@
       "category": "Caisses",
       "status": "En pool actif",
       "blurb": "Caisse récente à thème électrique, encore dans le pool de drop actuel.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 0.14,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 0.11,
+      "steam_volume": "96,749",
+      "skinport_price": 0.08,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 0.12
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 0.15
@@ -11592,6 +11588,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 0.14
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 0.11
         }
       ]
     },
@@ -11602,15 +11602,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Toute première caisse jamais sortie sur CS:GO.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 44.85,
+      "steam_volume": "7",
       "skinport_price": 33.26,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 54.94
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 33.5
@@ -11966,6 +11962,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 33.26
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 44.85
         }
       ]
     },
@@ -11976,15 +11976,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Caisse hivernale historique, très rare.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 11.75,
+      "steam_volume": "131",
       "skinport_price": 8.02,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 8.91
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 9.13
@@ -12340,6 +12336,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 8.02
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 11.75
         }
       ]
     },
@@ -12350,15 +12350,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Caisse hivernale contenant le M9 Bayonet.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 10.31,
+      "steam_volume": "37",
       "skinport_price": 7.69,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 10.95
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 7.22
@@ -12714,6 +12710,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 7.69
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 10.31
         }
       ]
     },
@@ -12724,15 +12724,11 @@
       "category": "Caisses",
       "status": "Hors pool de drop",
       "blurb": "Introduit le Huntsman Knife.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 7.9,
+      "steam_volume": "174",
       "skinport_price": 5.9,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 9.14
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 5.65
@@ -13088,6 +13084,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 5.9
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 7.9
         }
       ]
     },
@@ -13101,12 +13101,8 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": 752.76,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 820
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 820
@@ -13462,6 +13458,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 752.76
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 752.76
         }
       ]
     },
@@ -13474,13 +13474,9 @@
       "blurb": "Couteau M9 Bayonet, finition Vanilla (sans pattern spécial) — sert de prix plancher pour ce type de couteau.",
       "steam_price": null,
       "steam_volume": null,
-      "skinport_price": 520,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "skinport_price": 545,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 779.33
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 571.17
@@ -13836,6 +13832,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 520
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 545
         }
       ]
     },
@@ -13846,15 +13846,11 @@
       "category": "Couteaux",
       "status": "Vanilla",
       "blurb": "Couteau Bayonet, finition Vanilla (sans pattern spécial) — sert de prix plancher pour ce type de couteau.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 167.91,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 222.93,
+      "steam_volume": "5",
+      "skinport_price": 168.48,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 229.8
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 176.54
@@ -14210,6 +14206,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 167.91
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 222.93
         }
       ]
     },
@@ -14220,15 +14220,11 @@
       "category": "Couteaux",
       "status": "Vanilla",
       "blurb": "Couteau Flip Knife, finition Vanilla (sans pattern spécial) — sert de prix plancher pour ce type de couteau.",
-      "steam_price": null,
+      "steam_price": 175.55,
       "steam_volume": null,
       "skinport_price": 130,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 191.86
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 129.61
@@ -14584,6 +14580,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 130
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 175.55
         }
       ]
     },
@@ -14594,15 +14594,11 @@
       "category": "Couteaux",
       "status": "Vanilla",
       "blurb": "Couteau Gut Knife, finition Vanilla (sans pattern spécial) — sert de prix plancher pour ce type de couteau.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 49.39,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 64.63,
+      "steam_volume": "2",
+      "skinport_price": 49.69,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 66.51
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 47.82
@@ -14958,6 +14954,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 49.39
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 64.63
         }
       ]
     },
@@ -14968,15 +14968,11 @@
       "category": "Couteaux",
       "status": "Vanilla",
       "blurb": "Couteau Huntsman Knife, finition Vanilla (sans pattern spécial) — sert de prix plancher pour ce type de couteau.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 107.21,
+      "steam_volume": "2",
       "skinport_price": 92.99,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 128.42
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 89
@@ -15332,6 +15328,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 92.99
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 107.21
         }
       ]
     },
@@ -15342,15 +15342,11 @@
       "category": "Couteaux",
       "status": "Vanilla",
       "blurb": "Couteau Falchion Knife, finition Vanilla (sans pattern spécial) — sert de prix plancher pour ce type de couteau.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 102.04,
+      "steam_volume": "2",
       "skinport_price": 87.5,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 113.67
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 78.94
@@ -15706,6 +15702,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 87.5
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 102.04
         }
       ]
     },
@@ -15716,15 +15716,11 @@
       "category": "Couteaux",
       "status": "Vanilla",
       "blurb": "Couteau Bowie Knife, finition Vanilla (sans pattern spécial) — sert de prix plancher pour ce type de couteau.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 81.5,
+      "steam_volume": "1",
       "skinport_price": 65.48,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 93.05
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 66.56
@@ -16080,6 +16076,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 65.48
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 81.5
         }
       ]
     },
@@ -16091,14 +16091,10 @@
       "status": "Vanilla",
       "blurb": "Couteau Butterfly Knife, finition Vanilla (sans pattern spécial) — sert de prix plancher pour ce type de couteau.",
       "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 870,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_volume": "1",
+      "skinport_price": 891.89,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 931.1
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 931.1
@@ -16454,6 +16450,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 870
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 891.89
         }
       ]
     },
@@ -16467,12 +16467,8 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": 50,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 74.4
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 51.27
@@ -16828,6 +16824,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 50
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 50
         }
       ]
     },
@@ -16838,15 +16838,11 @@
       "category": "Couteaux",
       "status": "Vanilla",
       "blurb": "Couteau Navaja Knife, finition Vanilla (sans pattern spécial) — sert de prix plancher pour ce type de couteau.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 40.86,
+      "steam_volume": "19",
       "skinport_price": 34.69,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 32
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 32
@@ -17202,6 +17198,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 34.69
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 40.86
         }
       ]
     },
@@ -17212,15 +17212,11 @@
       "category": "Couteaux",
       "status": "Vanilla",
       "blurb": "Couteau Stiletto Knife, finition Vanilla (sans pattern spécial) — sert de prix plancher pour ce type de couteau.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 189.75,
+      "steam_volume": "8",
       "skinport_price": 140.72,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 189.61
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 150
@@ -17576,6 +17572,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 140.72
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 189.75
         }
       ]
     },
@@ -17586,15 +17586,11 @@
       "category": "Couteaux",
       "status": "Vanilla",
       "blurb": "Couteau Talon Knife, finition Vanilla (sans pattern spécial) — sert de prix plancher pour ce type de couteau.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 303.05,
+      "steam_volume": "5",
       "skinport_price": 240,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 326.77
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 247.24
@@ -17950,6 +17946,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 240
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 303.05
         }
       ]
     },
@@ -17960,15 +17960,11 @@
       "category": "Couteaux",
       "status": "Vanilla",
       "blurb": "Couteau Ursus Knife, finition Vanilla (sans pattern spécial) — sert de prix plancher pour ce type de couteau.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 69.6,
+      "steam_volume": "7",
       "skinport_price": 67.69,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 76.48
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 61.99
@@ -18324,6 +18320,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 67.69
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 69.6
         }
       ]
     },
@@ -18334,15 +18334,11 @@
       "category": "Couteaux",
       "status": "Vanilla",
       "blurb": "Couteau Classic Knife, finition Vanilla (sans pattern spécial) — sert de prix plancher pour ce type de couteau.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 198.87,
+      "steam_volume": "2",
       "skinport_price": 152.99,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 145.48
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 145.48
@@ -18698,6 +18694,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 152.99
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 198.87
         }
       ]
     },
@@ -18708,15 +18708,11 @@
       "category": "Couteaux",
       "status": "Vanilla",
       "blurb": "Couteau Paracord Knife, finition Vanilla (sans pattern spécial) — sert de prix plancher pour ce type de couteau.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 44,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 49.3,
+      "steam_volume": "20",
+      "skinport_price": 45.69,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 54.89
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 39.12
@@ -19072,6 +19068,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 44
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 49.3
         }
       ]
     },
@@ -19082,15 +19082,11 @@
       "category": "Couteaux",
       "status": "Vanilla",
       "blurb": "Couteau Survival Knife, finition Vanilla (sans pattern spécial) — sert de prix plancher pour ce type de couteau.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 48.64,
+      "steam_volume": "20",
       "skinport_price": 39.99,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 54.77
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 40.18
@@ -19446,6 +19442,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 39.99
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 48.64
         }
       ]
     },
@@ -19456,15 +19456,11 @@
       "category": "Couteaux",
       "status": "Vanilla",
       "blurb": "Couteau Nomad Knife, finition Vanilla (sans pattern spécial) — sert de prix plancher pour ce type de couteau.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 123.47,
+      "steam_volume": "8",
       "skinport_price": 96.38,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 118.98
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 95.74
@@ -19820,6 +19816,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 96.38
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 123.47
         }
       ]
     },
@@ -19830,15 +19830,11 @@
       "category": "Couteaux",
       "status": "Vanilla",
       "blurb": "Couteau Skeleton Knife, finition Vanilla (sans pattern spécial) — sert de prix plancher pour ce type de couteau.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 175.04,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 205.01,
+      "steam_volume": "8",
+      "skinport_price": 169.49,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 220.34
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 173.83
@@ -20194,6 +20190,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 175.04
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 205.01
         }
       ]
     },
@@ -20204,15 +20204,11 @@
       "category": "Couteaux",
       "status": "Vanilla",
       "blurb": "Couteau Kukri Knife, finition Vanilla (sans pattern spécial) — sert de prix plancher pour ce type de couteau.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 71.47,
+      "steam_volume": "20",
       "skinport_price": 56.42,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 82.49
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 61.34
@@ -20568,6 +20564,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 56.42
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 71.47
         }
       ]
     },
@@ -20581,7 +20581,7 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": null,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": []
     },
     {
@@ -20594,7 +20594,7 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": null,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": []
     },
     {
@@ -20607,7 +20607,7 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": null,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": []
     },
     {
@@ -20620,7 +20620,7 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": null,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": []
     },
     {
@@ -20633,7 +20633,7 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": null,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": []
     },
     {
@@ -20646,7 +20646,7 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": null,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": []
     },
     {
@@ -20659,7 +20659,7 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": null,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": []
     },
     {
@@ -20669,15 +20669,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Redline pour AK-47, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 20.46,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 26.47,
+      "steam_volume": "87",
+      "skinport_price": 19.78,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 28.29
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 22
@@ -21033,6 +21029,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 20.46
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 26.47
         }
       ]
     },
@@ -21043,15 +21043,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Asiimov pour AK-47, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 38.11,
+      "steam_volume": "50",
       "skinport_price": 31.14,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 45.46
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 31
@@ -21407,6 +21403,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 31.14
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 38.11
         }
       ]
     },
@@ -21417,15 +21417,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Fire Serpent pour AK-47, condition Field-Tested.",
-      "steam_price": null,
+      "steam_price": 800.46,
       "steam_volume": null,
-      "skinport_price": 544.36,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "skinport_price": 508.33,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 766.98
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 600
@@ -21781,6 +21777,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 544.36
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 800.46
         }
       ]
     },
@@ -21791,15 +21791,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Vulcan pour AK-47, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 127.12,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 161.35,
+      "steam_volume": "5",
+      "skinport_price": 131.37,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 128
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 128
@@ -22155,6 +22151,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 127.12
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 161.35
         }
       ]
     },
@@ -22165,15 +22165,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Bloodsport pour AK-47, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 110.13,
+      "steam_volume": "9",
       "skinport_price": 82,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 87.2
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 88
@@ -22529,6 +22525,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 82
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 110.13
         }
       ]
     },
@@ -22539,15 +22539,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Wasteland Rebel pour AK-47, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 71.3,
+      "steam_volume": "4",
       "skinport_price": 61.78,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 60.45
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 60.45
@@ -22903,6 +22899,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 61.78
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 71.3
         }
       ]
     },
@@ -22913,15 +22913,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Neon Rider pour AK-47, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 40.33,
+      "steam_volume": "30",
       "skinport_price": 31.66,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 42.24
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 33.17
@@ -23277,6 +23273,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 31.66
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 40.33
         }
       ]
     },
@@ -23287,15 +23287,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Fuel Injector pour AK-47, condition Field-Tested.",
-      "steam_price": null,
+      "steam_price": 135.15,
       "steam_volume": null,
       "skinport_price": 97.85,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 133.69
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 95.68
@@ -23651,6 +23647,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 97.85
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 135.15
         }
       ]
     },
@@ -23661,15 +23661,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Point Disarray pour AK-47, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 10.12,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 10.72,
+      "steam_volume": "116",
+      "skinport_price": 10.07,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 12.91
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 9.47
@@ -24025,6 +24021,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 10.12
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 10.72
         }
       ]
     },
@@ -24035,15 +24035,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Case Hardened pour AK-47, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 160,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 227.44,
+      "steam_volume": "1",
+      "skinport_price": 170,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 223.51
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 156.59
@@ -24399,6 +24395,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 160
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 227.44
         }
       ]
     },
@@ -24409,15 +24409,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Frontside Misty pour AK-47, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 11.31,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 13.45,
+      "steam_volume": "126",
+      "skinport_price": 10.98,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 15.68
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 11.99
@@ -24773,6 +24769,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 11.31
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 13.45
         }
       ]
     },
@@ -24783,15 +24783,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin The Empress pour AK-47, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 71,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 96.6,
+      "steam_volume": "6",
+      "skinport_price": 73,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 98.84
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 78
@@ -25147,6 +25143,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 71
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 96.6
         }
       ]
     },
@@ -25157,15 +25157,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Nightwish pour AK-47, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 43.18,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 56.99,
+      "steam_volume": "46",
+      "skinport_price": 45.15,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 64.65
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 46.05
@@ -25521,6 +25517,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 43.18
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 56.99
         }
       ]
     },
@@ -25531,15 +25531,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Legion of Anubis pour AK-47, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 32.6,
+      "steam_volume": "52",
       "skinport_price": 22.1,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 24.27
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 24.16
@@ -25895,6 +25891,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 22.1
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 32.6
         }
       ]
     },
@@ -25908,12 +25908,8 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": 291.42,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 486.97
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 291.42
@@ -26269,6 +26265,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 291.42
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 291.42
         }
       ]
     },
@@ -26282,12 +26282,8 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": 3437.01,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 3729.64
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 3729.64
@@ -26643,6 +26639,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 3437.01
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 3437.01
         }
       ]
     },
@@ -26653,15 +26653,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Asiimov pour M4A4, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 226.13,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 280.63,
+      "steam_volume": "1",
+      "skinport_price": 258.95,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 186.41
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 138.38
@@ -27017,6 +27013,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 226.13
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 280.63
         }
       ]
     },
@@ -27027,15 +27027,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Neo-Noir pour M4A4, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 29.94,
+      "steam_volume": "29",
       "skinport_price": 24.01,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 31.14
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 23.68
@@ -27391,6 +27387,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 24.01
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 29.94
         }
       ]
     },
@@ -27402,9 +27402,9 @@
       "status": "Field-Tested",
       "blurb": "Skin Poseidon pour M4A4, condition Field-Tested.",
       "steam_price": null,
-      "steam_volume": null,
+      "steam_volume": "1",
       "skinport_price": null,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": []
     },
     {
@@ -27417,7 +27417,7 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": null,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": []
     },
     {
@@ -27428,14 +27428,10 @@
       "status": "Field-Tested",
       "blurb": "Skin The Emperor pour M4A4, condition Field-Tested.",
       "steam_price": null,
-      "steam_volume": null,
+      "steam_volume": "15",
       "skinport_price": 38.76,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 54.81
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 40
@@ -27791,6 +27787,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 38.76
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 38.76
         }
       ]
     },
@@ -27801,15 +27801,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Desolate Space pour M4A4, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 11.44,
+      "steam_volume": "128",
       "skinport_price": 11,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 9.85
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 9.85
@@ -28165,6 +28161,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 11
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 11.44
         }
       ]
     },
@@ -28175,15 +28175,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin In Living Color pour M4A4, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 32.04,
+      "steam_volume": "12",
       "skinport_price": 25.03,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 24.46
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 24.46
@@ -28539,6 +28535,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 25.03
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 32.04
         }
       ]
     },
@@ -28550,14 +28550,10 @@
       "status": "Field-Tested",
       "blurb": "Skin Buzz Kill pour M4A4, condition Field-Tested.",
       "steam_price": null,
-      "steam_volume": null,
+      "steam_volume": "2",
       "skinport_price": 187,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 166.2
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 166.2
@@ -28913,6 +28909,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 187
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 187
         }
       ]
     },
@@ -28923,15 +28923,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Hyper Beast pour M4A1-S, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 109.38,
+      "steam_volume": "12",
       "skinport_price": 81.95,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 86
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 86
@@ -29287,6 +29283,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 81.95
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 109.38
         }
       ]
     },
@@ -29297,15 +29297,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Printstream pour M4A1-S, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 122.08,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 181.13,
+      "steam_volume": "9",
+      "skinport_price": 122.9,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 132.92
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 129
@@ -29661,6 +29657,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 122.08
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 181.13
         }
       ]
     },
@@ -29671,15 +29671,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Golden Coil pour M4A1-S, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 43.39,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 57.27,
+      "steam_volume": "11",
+      "skinport_price": 47.69,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 46.02
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 46.02
@@ -30035,6 +30031,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 43.39
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 57.27
         }
       ]
     },
@@ -30048,7 +30048,7 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": null,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": []
     },
     {
@@ -30058,15 +30058,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Player Two pour M4A1-S, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 50.75,
+      "steam_volume": "11",
       "skinport_price": 39,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 40.26
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 40.26
@@ -30422,6 +30418,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 39
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 50.75
         }
       ]
     },
@@ -30432,15 +30432,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Cyrex pour M4A1-S, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 163.6,
+      "steam_volume": "4",
       "skinport_price": 135.25,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 133.59
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 134.99
@@ -30796,6 +30792,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 135.25
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 163.6
         }
       ]
     },
@@ -30809,7 +30809,7 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": null,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": []
     },
     {
@@ -30819,15 +30819,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Decimator pour M4A1-S, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 10.72,
+      "steam_volume": "87",
       "skinport_price": 9.95,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 9.48
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 9.48
@@ -31183,6 +31179,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 9.95
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 10.72
         }
       ]
     },
@@ -31196,7 +31196,7 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": null,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": []
     },
     {
@@ -31209,12 +31209,8 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": 6350,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-06T13:27:26+00:00",
-          "p": 5634.34
-        },
         {
           "t": "2026-11-06T22:31:42+00:00",
           "p": 5634.34
@@ -31570,6 +31566,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 6350
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 6350
         }
       ]
     },
@@ -31580,15 +31580,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Asiimov pour AWP, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 106.09,
+      "steam_volume": "11",
       "skinport_price": 77.35,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 82.94
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 82.94
@@ -31944,6 +31940,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 77.35
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 106.09
         }
       ]
     },
@@ -31957,7 +31957,7 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": null,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": []
     },
     {
@@ -31970,12 +31970,8 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": 6400,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 6499
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 6499
@@ -32331,6 +32327,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 6400
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 6400
         }
       ]
     },
@@ -32341,15 +32341,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Neo-Noir pour AWP, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 29.22,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 37.42,
+      "steam_volume": "26",
+      "skinport_price": 30.45,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 43.63
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 30.99
@@ -32705,6 +32701,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 29.22
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 37.42
         }
       ]
     },
@@ -32715,15 +32715,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Hyper Beast pour AWP, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 29.72,
+      "steam_volume": "23",
       "skinport_price": 26.8,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 34.52
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 25
@@ -33079,6 +33075,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 26.8
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 29.72
         }
       ]
     },
@@ -33090,14 +33090,10 @@
       "status": "Field-Tested",
       "blurb": "Skin Wildfire pour AWP, condition Field-Tested.",
       "steam_price": null,
-      "steam_volume": null,
+      "steam_volume": "31",
       "skinport_price": 31.15,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 44.87
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 31.09
@@ -33453,6 +33449,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 31.15
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 31.15
         }
       ]
     },
@@ -33463,15 +33463,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Man-o'-war pour AWP, condition Field-Tested.",
-      "steam_price": null,
+      "steam_price": 106.66,
       "steam_volume": null,
       "skinport_price": 79.29,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 90.88
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 90.88
@@ -33827,6 +33823,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 79.29
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 106.66
         }
       ]
     },
@@ -33837,15 +33837,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Redline pour AWP, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 33.62,
+      "steam_volume": "26",
       "skinport_price": 32.99,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 26.35
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 26.35
@@ -34201,6 +34197,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 32.99
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 33.62
         }
       ]
     },
@@ -34211,15 +34211,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Fever Dream pour AWP, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 10.73,
+      "steam_volume": "36",
       "skinport_price": 8.94,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 12.57
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 9.63
@@ -34575,6 +34571,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 8.94
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 10.73
         }
       ]
     },
@@ -34585,15 +34585,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Chromatic Aberration pour AWP, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 31.35,
+      "steam_volume": "41",
       "skinport_price": 24.86,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 35.04
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 24.97
@@ -34949,6 +34945,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 24.86
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 31.35
         }
       ]
     },
@@ -34959,15 +34959,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Elite Build pour AWP, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 9.56,
+      "steam_volume": "18",
       "skinport_price": 8.29,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 7.98
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 7.98
@@ -35323,6 +35319,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 8.29
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 9.56
         }
       ]
     },
@@ -35336,7 +35336,7 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": null,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": []
     },
     {
@@ -35346,15 +35346,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Printstream pour Desert Eagle, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 25.71,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 35.01,
+      "steam_volume": "121",
+      "skinport_price": 25.77,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 36.48
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 27.03
@@ -35710,6 +35706,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 25.71
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 35.01
         }
       ]
     },
@@ -35720,15 +35720,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Code Red pour Desert Eagle, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 33.68,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 39.22,
+      "steam_volume": "7",
+      "skinport_price": 39.19,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 46.73
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 31
@@ -36084,6 +36080,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 33.68
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 39.22
         }
       ]
     },
@@ -36094,15 +36094,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Kumicho Dragon pour Desert Eagle, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 14.69,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 15.09,
+      "steam_volume": "46",
+      "skinport_price": 13.25,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 17.25
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 13.7
@@ -36458,6 +36454,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 14.69
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 15.09
         }
       ]
     },
@@ -36468,15 +36468,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Ocean Drive pour Desert Eagle, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 54.33,
+      "steam_volume": "3",
       "skinport_price": 45,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 69.19
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 48
@@ -36832,6 +36828,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 45
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 54.33
         }
       ]
     },
@@ -36845,7 +36845,7 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": null,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": []
     },
     {
@@ -36858,7 +36858,7 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": null,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": []
     },
     {
@@ -36868,15 +36868,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Mecha Industries pour Desert Eagle, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 3.83,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 5.01,
+      "steam_volume": "235",
+      "skinport_price": 3.95,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 5.17
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 3.9
@@ -37232,6 +37228,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 3.83
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 5.01
         }
       ]
     },
@@ -37245,7 +37245,7 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": null,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": []
     },
     {
@@ -37255,15 +37255,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Water Elemental pour Glock-18, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 18.34,
+      "steam_volume": "35",
       "skinport_price": 14.66,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 19.5
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 14.68
@@ -37619,6 +37615,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 14.66
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 18.34
         }
       ]
     },
@@ -37629,15 +37629,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Neo-Noir pour Glock-18, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 25.15,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 33.39,
+      "steam_volume": "11",
+      "skinport_price": 27.63,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 26.54
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 26.54
@@ -37993,6 +37989,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 25.15
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 33.39
         }
       ]
     },
@@ -38003,15 +38003,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Bullet Queen pour Glock-18, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 51.75,
+      "steam_volume": "10",
       "skinport_price": 40.93,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 55.69
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 41.56
@@ -38367,6 +38363,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 40.93
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 51.75
         }
       ]
     },
@@ -38377,15 +38377,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Moonrise pour Glock-18, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 0.84,
+      "steam_volume": "440",
       "skinport_price": 0.6,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 0.94
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 0.65
@@ -38741,6 +38737,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 0.6
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 0.84
         }
       ]
     },
@@ -38751,15 +38751,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Wasteland Rebel pour Glock-18, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 81.18,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 108.1,
+      "steam_volume": "7",
+      "skinport_price": 89.33,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 118.41
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 84.84
@@ -39115,6 +39111,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 81.18
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 108.1
         }
       ]
     },
@@ -39125,15 +39125,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Kill Confirmed pour USP-S, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 68.11,
+      "steam_volume": "9",
       "skinport_price": 49.13,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 49.77
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 48
@@ -39489,6 +39485,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 49.13
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 68.11
         }
       ]
     },
@@ -39499,15 +39499,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Neo-Noir pour USP-S, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 95.85,
+      "steam_volume": "6",
       "skinport_price": 72,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 113.4
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 78.71
@@ -39863,6 +39859,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 72
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 95.85
         }
       ]
     },
@@ -39873,15 +39873,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Orion pour USP-S, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 34.99,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 51.57,
+      "steam_volume": "3",
+      "skinport_price": 32.75,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 41.82
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 33.81
@@ -40237,6 +40233,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 34.99
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 51.57
         }
       ]
     },
@@ -40248,14 +40248,10 @@
       "status": "Field-Tested",
       "blurb": "Skin Printstream pour USP-S, condition Field-Tested.",
       "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 26.94,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_volume": "79",
+      "skinport_price": 28.07,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 36.45
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 28.41
@@ -40611,6 +40607,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 26.94
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 28.07
         }
       ]
     },
@@ -40621,15 +40621,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Cortex pour USP-S, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 3.33,
+      "steam_volume": "279",
       "skinport_price": 2.77,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 3.61
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 2.73
@@ -40985,6 +40981,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 2.77
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 3.33
         }
       ]
     },
@@ -40995,15 +40995,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Ticket to Hell pour USP-S, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 0.52,
+      "steam_volume": "987",
       "skinport_price": 0.38,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 0.57
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 0.4
@@ -41359,6 +41355,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 0.38
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 0.52
         }
       ]
     },
@@ -41369,15 +41369,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Asiimov pour P250, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 11.13,
+      "steam_volume": "43",
       "skinport_price": 8.81,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 11.97
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 9.25
@@ -41733,6 +41729,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 8.81
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 11.13
         }
       ]
     },
@@ -41744,14 +41744,10 @@
       "status": "Field-Tested",
       "blurb": "Skin Undertow pour P250, condition Field-Tested.",
       "steam_price": null,
-      "steam_volume": null,
+      "steam_volume": "1",
       "skinport_price": 24.54,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 23.3
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 29.99
@@ -42107,6 +42103,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 24.54
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 24.54
         }
       ]
     },
@@ -42117,15 +42117,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Nuclear Threat pour P250, condition Field-Tested.",
-      "steam_price": null,
+      "steam_price": 36.39,
       "steam_volume": null,
       "skinport_price": 26.82,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 36.85
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 30.16
@@ -42481,6 +42477,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 26.82
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 36.39
         }
       ]
     },
@@ -42491,15 +42491,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Mehndi pour P250, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 15.91,
+      "steam_volume": "2",
       "skinport_price": 15.6,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 15
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 15
@@ -42855,6 +42851,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 15.6
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 15.91
         }
       ]
     },
@@ -42865,15 +42865,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Iron Clad pour P250, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 0.51,
+      "steam_volume": "72",
       "skinport_price": 0.32,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 0.28
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 0.28
@@ -43229,6 +43225,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 0.32
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 0.51
         }
       ]
     },
@@ -43239,15 +43239,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Case Hardened pour Five-SeveN, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 10.86,
+      "steam_volume": "5",
       "skinport_price": 8.99,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 9.72
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 9.72
@@ -43603,6 +43599,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 8.99
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 10.86
         }
       ]
     },
@@ -43613,15 +43613,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Hyper Beast pour Five-SeveN, condition Field-Tested.",
-      "steam_price": null,
+      "steam_price": 292.75,
       "steam_volume": null,
       "skinport_price": 194.19,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 171.14
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 172.72
@@ -43977,6 +43973,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 194.19
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 292.75
         }
       ]
     },
@@ -43987,15 +43987,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Monkey Business pour Five-SeveN, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 11.38,
+      "steam_volume": "37",
       "skinport_price": 9.31,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 9.26
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 9.26
@@ -44351,6 +44347,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 9.31
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 11.38
         }
       ]
     },
@@ -44361,15 +44361,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Fuel Injector pour Tec-9, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 10.73,
+      "steam_volume": "21",
       "skinport_price": 8.7,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 11.36
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 8.96
@@ -44725,6 +44721,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 8.7
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 10.73
         }
       ]
     },
@@ -44735,15 +44735,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Nuclear Threat pour Tec-9, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 52.38,
+      "steam_volume": "1",
       "skinport_price": 37.66,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 50.32
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 46.02
@@ -45099,6 +45095,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 37.66
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 52.38
         }
       ]
     },
@@ -45109,15 +45109,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Bamboo Forest pour Tec-9, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 5.25,
+      "steam_volume": "7",
       "skinport_price": 4.47,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 4.8
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 3.65
@@ -45473,6 +45469,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 4.47
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 5.25
         }
       ]
     },
@@ -45483,15 +45483,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Tigris pour CZ75-Auto, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 2.12,
+      "steam_volume": "17",
       "skinport_price": 1.59,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 2.39
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 1.68
@@ -45847,6 +45843,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 1.59
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 2.12
         }
       ]
     },
@@ -45860,12 +45860,8 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": 58.89,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 73.27
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 61.09
@@ -46221,6 +46217,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 58.89
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 58.89
         }
       ]
     },
@@ -46231,15 +46231,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Xiangliu pour CZ75-Auto, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 11.42,
+      "steam_volume": "6",
       "skinport_price": 9,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 12.83
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 9.25
@@ -46595,6 +46591,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 9
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 11.42
         }
       ]
     },
@@ -46605,15 +46605,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Asiimov pour P90, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 169.99,
+      "steam_volume": "7",
       "skinport_price": 129,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 175.66
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 136.65
@@ -46969,6 +46965,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 129
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 169.99
         }
       ]
     },
@@ -46979,15 +46979,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Trigon pour P90, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 7.18,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 9.95,
+      "steam_volume": "2",
+      "skinport_price": 7.02,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 9.56
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 7.17
@@ -47343,6 +47339,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 7.18
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 9.95
         }
       ]
     },
@@ -47353,15 +47353,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Sunset Lily pour P90, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 9.93,
+      "steam_volume": "4",
       "skinport_price": 7.09,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 9.49
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 6.83
@@ -47717,6 +47713,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 7.09
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 9.93
         }
       ]
     },
@@ -47728,14 +47728,10 @@
       "status": "Field-Tested",
       "blurb": "Skin Neon Rider pour MAC-10, condition Field-Tested.",
       "steam_price": null,
-      "steam_volume": null,
+      "steam_volume": "11",
       "skinport_price": 80,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 89.22
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 89.22
@@ -48091,6 +48087,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 80
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 80
         }
       ]
     },
@@ -48104,7 +48104,7 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": null,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": []
     },
     {
@@ -48114,15 +48114,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Stalker pour MAC-10, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 36.13,
+      "steam_volume": "4",
       "skinport_price": 27,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 42.73
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 27.72
@@ -48478,6 +48474,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 27
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 36.13
         }
       ]
     },
@@ -48488,15 +48488,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Bulldozer pour MP9, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 108.62,
+      "steam_volume": "1",
       "skinport_price": 67.67,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 124.79
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 79.18
@@ -48852,6 +48848,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 67.67
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 108.62
         }
       ]
     },
@@ -48862,15 +48862,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Hydra pour MP9, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 4.33,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 5.21,
+      "steam_volume": "28",
+      "skinport_price": 8.25,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 6.01
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 4.58
@@ -49226,6 +49222,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 4.33
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 5.21
         }
       ]
     },
@@ -49236,15 +49236,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Starlight Protector pour MP9, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 42.48,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 53.79,
+      "steam_volume": "86",
+      "skinport_price": 44.37,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 59.88
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 44.37
@@ -49600,6 +49596,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 42.48
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 53.79
         }
       ]
     },
@@ -49610,15 +49610,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Primal Saber pour UMP-45, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 8.65,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 11.23,
+      "steam_volume": "26",
+      "skinport_price": 8.59,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 12.65
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 9.11
@@ -49974,6 +49970,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 8.65
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 11.23
         }
       ]
     },
@@ -49984,15 +49984,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Momentum pour UMP-45, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 4.15,
+      "steam_volume": "21",
       "skinport_price": 3.15,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 4.49
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 3.49
@@ -50348,6 +50344,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 3.15
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 4.15
         }
       ]
     },
@@ -50358,15 +50358,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Chatterbox pour Galil AR, condition Field-Tested.",
-      "steam_price": null,
+      "steam_price": 191.76,
       "steam_volume": null,
       "skinport_price": 142,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 264.36
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 147.36
@@ -50722,6 +50718,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 142
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 191.76
         }
       ]
     },
@@ -50733,14 +50733,10 @@
       "status": "Field-Tested",
       "blurb": "Skin Cerberus pour Galil AR, condition Field-Tested.",
       "steam_price": null,
-      "steam_volume": null,
+      "steam_volume": "5",
       "skinport_price": 22.74,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 24.08
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 20
@@ -51096,6 +51092,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 22.74
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 22.74
         }
       ]
     },
@@ -51106,15 +51106,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Sugar Rush pour Galil AR, condition Field-Tested.",
-      "steam_price": null,
+      "steam_price": 53.77,
       "steam_volume": null,
       "skinport_price": 69.69,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 43.41
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 32.76
@@ -51470,6 +51466,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 69.69
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 53.77
         }
       ]
     },
@@ -51480,15 +51480,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Roll Cage pour FAMAS, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 81.85,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 98.99,
+      "steam_volume": "3",
+      "skinport_price": 83,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 110.32
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 82.46
@@ -51844,6 +51840,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 81.85
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 98.99
         }
       ]
     },
@@ -51855,14 +51855,10 @@
       "status": "Field-Tested",
       "blurb": "Skin Afterimage pour FAMAS, condition Field-Tested.",
       "steam_price": null,
-      "steam_volume": null,
+      "steam_volume": "3",
       "skinport_price": 12.53,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 16.87
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 15.23
@@ -52218,6 +52214,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 12.53
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 12.53
         }
       ]
     },
@@ -52228,15 +52228,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Integrale pour SG 553, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 6.12,
+      "steam_volume": "14",
       "skinport_price": 5,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 7.65
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 7.99
@@ -52592,6 +52588,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 5
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 6.12
         }
       ]
     },
@@ -52602,15 +52602,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Tiger Moth pour SG 553, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 1.1,
+      "steam_volume": "17",
       "skinport_price": 0.82,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 1.08
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 0.82
@@ -52966,6 +52962,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 0.82
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 1.1
         }
       ]
     },
@@ -52976,15 +52976,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Chameleon pour AUG, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 77.7,
+      "steam_volume": "10",
       "skinport_price": 55,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 80.79
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 59.33
@@ -53340,6 +53336,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 55
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 77.7
         }
       ]
     },
@@ -53350,15 +53350,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Akihabara Accept pour AUG, condition Field-Tested.",
-      "steam_price": null,
+      "steam_price": 476.98,
       "steam_volume": null,
       "skinport_price": 411.02,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 558.57
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 421.24
@@ -53714,6 +53710,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 411.02
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 476.98
         }
       ]
     },
@@ -53724,15 +53724,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Torque pour AUG, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 3.98,
+      "steam_volume": "5",
       "skinport_price": 3.14,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 4.94
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 3.57
@@ -54088,6 +54084,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 3.14
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 3.98
         }
       ]
     },
@@ -54098,15 +54098,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Dragonfire pour SSG 08, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 201.78,
+      "steam_volume": "2",
       "skinport_price": 166.16,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 153.64
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 153.64
@@ -54462,6 +54458,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 166.16
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 201.78
         }
       ]
     },
@@ -54472,15 +54472,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Blood in the Water pour SSG 08, condition Field-Tested.",
-      "steam_price": null,
+      "steam_price": 125.9,
       "steam_volume": null,
       "skinport_price": 105.95,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 94.72
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 67.25
@@ -54836,6 +54832,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 105.95
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 125.9
         }
       ]
     },
@@ -54846,15 +54846,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Flux pour G3SG1, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 5.71,
+      "steam_volume": "15",
       "skinport_price": 4.94,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 6.63
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 5.25
@@ -55210,6 +55206,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 4.94
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 5.71
         }
       ]
     },
@@ -55220,15 +55220,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Orange Crash pour G3SG1, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 0.42,
+      "steam_volume": "28",
       "skinport_price": 0.27,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 0.42
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 0.27
@@ -55584,6 +55580,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 0.27
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 0.42
         }
       ]
     },
@@ -55594,15 +55594,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Cardiac pour SCAR-20, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 7.41,
+      "steam_volume": "3",
       "skinport_price": 7.2,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 7.94
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 6.19
@@ -55958,6 +55954,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 7.2
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 7.41
         }
       ]
     },
@@ -55969,14 +55969,10 @@
       "status": "Field-Tested",
       "blurb": "Skin Bloodsport pour SCAR-20, condition Field-Tested.",
       "steam_price": null,
-      "steam_volume": null,
+      "steam_volume": "7",
       "skinport_price": 8.95,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 12.03
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 9.12
@@ -56332,6 +56328,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 8.95
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 8.95
         }
       ]
     },
@@ -56342,15 +56342,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Hyper Beast pour Nova, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 9.52,
+      "steam_volume": "10",
       "skinport_price": 9.24,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 12.14
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 8.04
@@ -56706,6 +56702,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 9.24
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 9.52
         }
       ]
     },
@@ -56716,15 +56716,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Antique pour Nova, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 10.3,
+      "steam_volume": "1",
       "skinport_price": 7.69,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 17.05
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 7.76
@@ -57080,6 +57076,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 7.69
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 10.3
         }
       ]
     },
@@ -57090,15 +57090,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Seasons pour XM1014, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 1.21,
+      "steam_volume": "13",
       "skinport_price": 0.88,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 1.3
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 0.93
@@ -57454,6 +57450,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 0.88
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 1.21
         }
       ]
     },
@@ -57464,15 +57464,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Tranquility pour XM1014, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 7.45,
+      "steam_volume": "3",
       "skinport_price": 8.9,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 8.3
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 10
@@ -57828,6 +57824,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 8.9
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 7.45
         }
       ]
     },
@@ -57841,7 +57841,7 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": null,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": []
     },
     {
@@ -57851,15 +57851,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Cinquedea pour MAG-7, condition Field-Tested.",
-      "steam_price": null,
+      "steam_price": 701.55,
       "steam_volume": null,
       "skinport_price": 426.62,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 452.14
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 452.14
@@ -58215,6 +58211,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 426.62
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 701.55
         }
       ]
     },
@@ -58225,15 +58225,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Firestarter pour MAG-7, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 0.51,
+      "steam_volume": "6",
       "skinport_price": 0.4,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 0.58
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 0.54
@@ -58589,6 +58585,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 0.4
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 0.51
         }
       ]
     },
@@ -58602,7 +58602,7 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": null,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": []
     },
     {
@@ -58612,15 +58612,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Emerald Poison Dart pour M249, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 1.18,
+      "steam_volume": "2",
       "skinport_price": 0.95,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 1.38
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 0.94
@@ -58976,6 +58972,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 0.95
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 1.18
         }
       ]
     },
@@ -58989,7 +58989,7 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": null,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": []
     },
     {
@@ -58999,15 +58999,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Fire Elemental pour P2000, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 72.73,
+      "steam_volume": "2",
       "skinport_price": 56.41,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 80.5
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 59.62
@@ -59363,6 +59359,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 56.41
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 72.73
         }
       ]
     },
@@ -59373,15 +59373,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Fade pour R8 Revolver, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 81.1,
+      "steam_volume": "2",
       "skinport_price": 61.38,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 64.06
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 64.06
@@ -59737,6 +59733,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 61.38
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 81.1
         }
       ]
     },
@@ -59747,15 +59747,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Amber Fade pour R8 Revolver, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 0.97,
+      "steam_volume": "129",
       "skinport_price": 0.72,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 1.21
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 0.83
@@ -60111,6 +60107,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 0.72
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 0.97
         }
       ]
     },
@@ -60121,15 +60121,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Cobra Strike pour Dual Berettas, condition Field-Tested.",
-      "steam_price": null,
+      "steam_price": 50.44,
       "steam_volume": null,
       "skinport_price": 45,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 47.98
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 31.84
@@ -60485,6 +60481,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 45
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 50.44
         }
       ]
     },
@@ -60495,15 +60495,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Melondrama pour Dual Berettas, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 5.53,
+      "steam_volume": "203",
       "skinport_price": 4.39,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 5.92
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 4.45
@@ -60859,6 +60855,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 4.39
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 5.53
         }
       ]
     },
@@ -60869,15 +60869,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Bloodsport pour MP7, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 24.13,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 29.84,
+      "steam_volume": "19",
+      "skinport_price": 21.74,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 37.37
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 23
@@ -61233,6 +61229,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 24.13
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 29.84
         }
       ]
     },
@@ -61243,15 +61243,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Nemesis pour MP7, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 6.68,
+      "steam_volume": "2",
       "skinport_price": 5.75,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 7.15
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 5.57
@@ -61607,6 +61603,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 5.75
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 6.68
         }
       ]
     },
@@ -61620,7 +61620,7 @@
       "steam_price": null,
       "steam_volume": null,
       "skinport_price": null,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": []
     },
     {
@@ -61630,15 +61630,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Phosphor pour MP5-SD, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
-      "skinport_price": 3.24,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "steam_price": 4.26,
+      "steam_volume": "32",
+      "skinport_price": 3.36,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 4.41
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 3.61
@@ -61994,6 +61990,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 3.24
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 4.26
         }
       ]
     },
@@ -62004,15 +62004,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin High Roller pour PP-Bizon, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 9.29,
+      "steam_volume": "14",
       "skinport_price": 8.47,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 11.28
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 8.19
@@ -62368,6 +62364,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 8.47
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 9.29
         }
       ]
     },
@@ -62378,15 +62378,11 @@
       "category": "Armes",
       "status": "Field-Tested",
       "blurb": "Skin Osiris pour PP-Bizon, condition Field-Tested.",
-      "steam_price": null,
-      "steam_volume": null,
+      "steam_price": 1.97,
+      "steam_volume": "19",
       "skinport_price": 1.57,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
-        {
-          "t": "2026-11-08T12:27:36+00:00",
-          "p": 2.18
-        },
         {
           "t": "2026-11-08T21:28:49+00:00",
           "p": 1.63
@@ -62742,6 +62738,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 1.57
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 1.97
         }
       ]
     },
@@ -62754,8 +62754,8 @@
       "blurb": "Skin Mjölnir pour Negev, condition Field-Tested.",
       "steam_price": null,
       "steam_volume": null,
-      "skinport_price": 1729,
-      "last_checked": "2026-12-18T11:46:43+00:00",
+      "skinport_price": 1699,
+      "last_checked": "2026-12-18T17:07:00+00:00",
       "history": [
         {
           "t": "2026-11-27T01:17:01+00:00",
@@ -62868,6 +62868,10 @@
         {
           "t": "2026-12-18T11:46:43+00:00",
           "p": 1729
+        },
+        {
+          "t": "2026-12-18T17:07:00+00:00",
+          "p": 1699
         }
       ]
     }
